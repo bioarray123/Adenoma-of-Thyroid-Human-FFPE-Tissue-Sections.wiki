@@ -1,0 +1,3 @@
+Formalin-fixed paraffin-embedded (FFPE) tissue specimens are mainly used by the medical community and researchers to preserve biopsy samples in formaldehyde and then embed them into paraffin wax blocks. This process preserves the proteins and structures of the tissue. After storing it into a block, thin slices of the FFPE block can be made and is then mounted on a microscope slide to enable examination.
+
+We can provide you with FFPE sections and blocks of various human tissues, including normal tissues and diseased tissues. [Adenoma of Thyroid Human FFPE Tissue Sections](https://www.histobiolab.com/adenoma-of-thyroid-human-ffpe-tissue-sections-hff126-item-491.html)
